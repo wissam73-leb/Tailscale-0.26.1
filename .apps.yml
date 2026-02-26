@@ -1,0 +1,8 @@
+---
+channel: stable
+apps:
+  
+  tailscale:
+    repository: wissam73-leb/Tailscale-0.26.1
+    target: tailscale 0.26.1
+    image: ghcr.io/wissam73-leb/Tailscale-0.26.1
